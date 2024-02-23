@@ -1,3 +1,6 @@
+## Chrome
+##### [Chrome Web Store](https://chromewebstore.google.com/detail/iridium-for-youtube/gbjmgndncjkjfcnpfhgidhbgokofegbl)
+---
 ## Firefox
 ##### [AMO store](https://addons.mozilla.org/firefox/addon/particle-iridium/)
 ---
