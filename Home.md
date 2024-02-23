@@ -1,32 +1,16 @@
-**[Download](https://github.com/ParticleCore/Iridium/wiki/Download) | [Features](https://github.com/ParticleCore/Iridium/wiki/Features) | [Report a problem](https://github.com/ParticleCore/Iridium/wiki/Report-a-bug) | [Donate](https://github.com/ParticleCore/Iridium/wiki/Donate)**
+### About
+Iridium is an extension created to help make the experience on YouTube better by controlling nuisances, improving existing functionalities, and adding new ones.
 
-[![current version](https://img.shields.io/github/release/ParticleCore/Iridium/all.svg)](https://github.com/ParticleCore/Iridium/releases/latest)
+Currently the extension is built specifically to work with Firefox and Chrome, and it is available on their extension stores. The extension is also available as a self-hosted Firefox extension.
 
-Iridium (former [YouTube Plus](https://github.com/ParticleCore/Particle)) is an extension built to improve the user experience on the new YouTube Material layout.  
+[Firefox AMO Store](https://addons.mozilla.org/en-US/firefox/addon/particle-iridium/) | [Firefox self-hosted](https://github.com/ParticleCore/Iridium/wiki/Download#add-on) | [Chrome Web Store](https://chromewebstore.google.com/detail/iridium-for-youtube/gbjmgndncjkjfcnpfhgidhbgokofegbl)
 
-Current bug support is being provided only for:  
+### Feature requests
+Feature requests are always welcome, but not all can be implemented either due to their complexity, fragility, or simply because it might not make sense to have it in the extension when another extension might already provide it.
 
-[![Firefox 57+](https://img.shields.io/badge/Firefox-57%2B-orange.svg)](https://www.mozilla.org/firefox)  
+Feel free to open a new issue in the repository, try to be clear about what it should do, and if you feel like it might need an example please include it.
 
----
+### Support
+Quite often issues might not be related to the extension, so it is always a good idea to troubleshoot before reporting a problem.
 
-Thank you to the people that have contributed to the locales:  
-
-Language|Translators
-:--------|:-----------
-Bulgarian| [AdmiralAnimE](https://github.com/AdmiralAnimE)
-Chinese (Simplified) | [YFdyh000](https://github.com/yfdyh000), [haiwx](https://github.com/haiwx), [deluxghost](https://github.com/deluxghost)
-Chinese (Traditional) | [Gaz](https://github.com/GazCore), [zhtw2013](https://github.com/zhtw2013)
-Czech | [Ondřej Sekáč](https://github.com/seky16)
-Deutsch| [Sebastian Barfurth](https://github.com/sebastianbarfurth), [2g4y1](https://github.com/2g4y1), [Christian Heinrichs](https://github.com/christianheinrichs), [007checker](https://github.com/007checker)
-Finnish | [Rain](https://github.com/Rainyan)
-French | [Théo](https://github.com/tete0148), [Hugo Vigne](https://github.com/Kemipso), [olmium](https://github.com/olmium), [Nallat](https://github.com/Nallat), [Seeven](https://github.com/SeevenDev)
-Greek | [Apostolos Tympakianakis](https://github.com/tympapost)
-Italian | [Patrick Gazzola](https://github.com/gzz93)
-Korean | [Khinenw](https://github.com/HelloWorld017)
-Netherlands | [Royalgamer06](https://github.com/Royalgamer06)
-Polish | [Gilukm](https://github.com/Gilukm), [kostek00](https://github.com/kostek00)
-Portuguese (Brazil) | [Igor Antun](https://github.com/IgorAntun)
-Russian | [Parasite03](https://github.com/Parasite03), [Habetdin](https://github.com/Habetdin)
-Spanish | [Freddy Morán Jr.](https://github.com/Freddynic159)
-Turkish| [adeep](https://github.com/adeep), [Sinan](https://github.com/SnnUntz)
+Check the [instructions](https://github.com/ParticleCore/Iridium/wiki/Report-a-bug) to see how to proceed.
