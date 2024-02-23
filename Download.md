@@ -3,7 +3,6 @@
 ---
 ## Firefox
 ##### [AMO store](https://addons.mozilla.org/firefox/addon/particle-iridium/)
----
 ##### [Add-on](https://github.com/ParticleCore/Iridium/raw/master/dist/Iridium.xpi)
 signed and hosted on GitHub, read the installation instructions below
  - Click on the add-on link and save the add-on in your computer
